@@ -1,5 +1,7 @@
 # ESM2_AMP: an Interpretable Framework for Protein-protein Interactions Prediction and Biological Mechanism Discovery
 
+> **Publication:** *Briefings in Bioinformatics* (2025). [Read the paper](https://doi.org/10.1093/bib/bbaf434).
+
 ## What it does
 
 Predict whether two proteins interact from their amino-acid sequences, and
